@@ -1,0 +1,16 @@
+# Virtual environment (Python modules)
+env/
+venv/
+ENV/
+
+# Secrets and API keys
+.env
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations (Optional but recommended)
+.vscode/
+.idea/
